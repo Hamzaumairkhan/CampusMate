@@ -12,6 +12,19 @@
     <string name="ok">OK</string>
     <string name="close">Close</string>
 
+    <!-- Menus & Tabs -->
+    <string name="menu_home">Home</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_refresh">Refresh Data</string>
+    <string name="menu_edit">Edit Item</string>
+    <string name="menu_delete">Delete Item</string>
+    <string name="menu_view_details">View Details</string>
+    <string name="tab_home">Overview</string>
+    <string name="tab_assignments">Assignments</string>
+    <string name="tab_notes">Study Notes</string>
+    <string name="tab_courses">My Courses</string>
+
     <!-- Splash Screen -->
     <string name="splash_loading">Initializing Companion App...</string>
 

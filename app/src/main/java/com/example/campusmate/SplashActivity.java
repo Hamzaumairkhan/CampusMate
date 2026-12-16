@@ -27,7 +27,7 @@ public class SplashActivity extends AppCompatActivity {
         new Handler(Looper.getMainLooper()).postDelayed(() -> {
             Intent intent;
             if (sessionManager.isLoggedIn()) {
-                intent = new Intent(SplashActivity.this, DashboardActivity.class);
+                intent = new Intent(SplashActivity.this, MainActivity.class);
             } else {
                 intent = new Intent(SplashActivity.this, LoginActivity.class);
             }
