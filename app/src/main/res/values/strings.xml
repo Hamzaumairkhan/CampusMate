@@ -1,0 +1,121 @@
+<resources>
+    <!-- App Details -->
+    <string name="app_name">CampusMate</string>
+    <string name="app_tagline">Your Ultimate Student Companion</string>
+    <string name="welcome_to_campusmate">Welcome to CampusMate</string>
+
+    <!-- Navigation / General -->
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="submit">Submit</string>
+    <string name="ok">OK</string>
+    <string name="close">Close</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading">Initializing Companion App...</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your student portal</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="btn_login">Sign In</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="register_now">Register Now</string>
+
+    <!-- Registration Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Register your student companion account</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="student_id_hint">Student ID (e.g., ST12345)</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="select_department">Select Department / Major</string>
+    <string name="btn_register">Register Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_in">Sign In</string>
+
+    <!-- Departments Array -->
+    <string-array name="department_array">
+        <item>-- Select Department --</item>
+        <item>Computer Science &amp; IT</item>
+        <item>Software Engineering</item>
+        <item>Electrical Engineering</item>
+        <item>Business Administration</item>
+        <item>Mechanical Engineering</item>
+        <item>Civil Engineering</item>
+        <item>Medicine &amp; Health Sciences</item>
+    </string-array>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_subtitle">Enter your registered email to locate your account</string>
+    <string name="btn_verify_account">Verify Account</string>
+
+    <!-- Reset Password Screen -->
+    <string name="reset_title">Reset Password</string>
+    <string name="reset_subtitle">Create a new secure password for your account</string>
+    <string name="new_password_hint">New Password</string>
+    <string name="confirm_new_password_hint">Confirm New Password</string>
+    <string name="btn_reset_password">Update Password</string>
+
+    <!-- Student Dashboard -->
+    <string name="dashboard_welcome">Welcome back,</string>
+    <string name="student_status">Active Student</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="card_courses">My Courses</string>
+    <string name="card_courses_sub">4 Active Enrolled</string>
+    <string name="card_attendance">Attendance</string>
+    <string name="card_attendance_sub">94% Present Overall</string>
+    <string name="card_events">Announcements</string>
+    <string name="card_events_sub">2 New Campus Events</string>
+    <string name="card_grades">GPA Calculator</string>
+    <string name="card_grades_sub">Current CGPA: 3.82</string>
+    <string name="card_library">Digital Library</string>
+    <string name="card_library_sub">3 Books Borrowed</string>
+    <string name="card_profile">My Profile</string>
+    <string name="card_profile_sub">View &amp; Edit Profile</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Student Profile</string>
+    <string name="academic_info">Academic Information</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_department">Department / Major</string>
+    <string name="label_status">Academic Status</string>
+    <string name="account_settings">Preferences &amp; Actions</string>
+    <string name="dark_mode">Night Mode</string>
+    <string name="btn_edit_profile">Edit Profile</string>
+    <string name="btn_logout">Log Out</string>
+
+    <!-- Dialog Strings -->
+    <string name="edit_profile_title">Edit Student Profile</string>
+    <string name="courses_dialog_title">Enrolled Courses</string>
+    <string name="attendance_dialog_title">Attendance Summary</string>
+    <string name="events_dialog_title">Campus Announcements</string>
+    <string name="grades_dialog_title">GPA &amp; Grade Breakdown</string>
+    <string name="library_dialog_title">Digital Library Resources</string>
+    <string name="logout_confirm_title">Confirm Log Out</string>
+    <string name="logout_confirm_msg">Are you sure you want to log out of CampusMate?</string>
+
+    <!-- Validations & Messages -->
+    <string name="err_empty_name">Full Name is required</string>
+    <string name="err_empty_student_id">Student ID is required</string>
+    <string name="err_empty_email">Email address is required</string>
+    <string name="err_invalid_email">Please enter a valid email address</string>
+    <string name="err_empty_password">Password is required</string>
+    <string name="err_short_password">Password must be at least 6 characters</string>
+    <string name="err_empty_confirm_password">Please confirm your password</string>
+    <string name="err_password_mismatch">Passwords do not match</string>
+    <string name="err_select_department">Please select a valid department</string>
+    <string name="err_user_exists">An account with this email already exists</string>
+    <string name="err_invalid_credentials">Invalid email or password</string>
+    <string name="err_email_not_found">No account found with this email</string>
+
+    <string name="msg_register_success">Registration successful! Please sign in.</string>
+    <string name="msg_reset_success">Password updated successfully! Please sign in.</string>
+    <string name="msg_profile_updated">Profile updated successfully!</string>
+    <string name="msg_logout_success">Logged out successfully.</string>
+</resources>
